@@ -177,7 +177,7 @@
                 <FontIcon x:Name="RepeatIcon" Glyph="&#xE8EE;" FontSize="16"/>
               </Button>
             </StackPanel>
-            <Grid ColumnSpacing="12" MaxWidth="680" HorizontalAlignment="Center">
+            <Grid x:Name="SeekLayout" ColumnSpacing="12" Width="680" MaxWidth="680" HorizontalAlignment="Center">
               <Grid.ColumnDefinitions><ColumnDefinition Width="44"/><ColumnDefinition Width="*"/><ColumnDefinition Width="44"/></Grid.ColumnDefinitions>
               <TextBlock x:Name="ElapsedText" Text="0:00" FontSize="12" Foreground="{StaticResource AuroraTextOnArt}" VerticalAlignment="Center" TextAlignment="Right"/>
               <Slider x:Name="SeekSlider" Grid.Column="1" Minimum="0" Maximum="1" IsEnabled="False" IsThumbToolTipEnabled="False"
