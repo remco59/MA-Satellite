@@ -174,7 +174,7 @@
                 <FontIcon Glyph="&#xE721;" FontSize="16"/><TextBlock Grid.Column="1" Tag="label" Text="Search" VerticalAlignment="Center"/>
               </Grid>
             </Button>
-            <TextBlock Tag="label" Text="YOUR COLLECTION" Margin="14,20,0,6" Style="{StaticResource AuroraSectionLabelStyle}"/>
+            <TextBlock Tag="label" Text="YOUR LIBRARY" Margin="14,20,0,6" Style="{StaticResource AuroraSectionLabelStyle}"/>
             <Button x:Name="NavPlaylist" Tag="playlist" Click="OnNavigate" Style="{StaticResource AuroraNavButtonStyle}"
                     ToolTipService.ToolTip="Playlists" AutomationProperties.Name="Playlists">
               <Grid ColumnSpacing="14">
@@ -203,19 +203,11 @@
                 <FontIcon Glyph="&#xE8D6;" FontSize="16"/><TextBlock Grid.Column="1" Tag="label" Text="Tracks" VerticalAlignment="Center"/>
               </Grid>
             </Button>
-            <TextBlock Tag="label" Text="PLAYBACK" Margin="14,20,0,6" Style="{StaticResource AuroraSectionLabelStyle}"/>
-            <Button x:Name="NavNow" Tag="now" Click="OnNavigate" Style="{StaticResource AuroraNavButtonStyle}"
-                    ToolTipService.ToolTip="Now playing" AutomationProperties.Name="Now playing">
+            <Button x:Name="NavGenres" Tag="genre" Click="OnNavigate" Style="{StaticResource AuroraNavButtonStyle}"
+                    ToolTipService.ToolTip="Genres" AutomationProperties.Name="Genres">
               <Grid ColumnSpacing="14">
                 <Grid.ColumnDefinitions><ColumnDefinition Width="20"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
-                <FontIcon Glyph="&#xE767;" FontSize="16"/><TextBlock Grid.Column="1" Tag="label" Text="Now playing" VerticalAlignment="Center"/>
-              </Grid>
-            </Button>
-            <Button x:Name="NavQueue" Click="OnOpenQueue" Style="{StaticResource AuroraNavButtonStyle}"
-                    ToolTipService.ToolTip="Queue" AutomationProperties.Name="Queue">
-              <Grid ColumnSpacing="14">
-                <Grid.ColumnDefinitions><ColumnDefinition Width="20"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
-                <FontIcon Glyph="&#xE8FD;" FontSize="16"/><TextBlock Grid.Column="1" Tag="label" Text="Queue" VerticalAlignment="Center"/>
+                <FontIcon Glyph="&#xE8D6;" FontSize="16"/><TextBlock Grid.Column="1" Tag="label" Text="Genres" VerticalAlignment="Center"/>
               </Grid>
             </Button>
             <Button x:Name="NavRadio" Tag="radio" Click="OnNavigate" Style="{StaticResource AuroraNavButtonStyle}"
@@ -245,13 +237,6 @@
               <Grid ColumnSpacing="14">
                 <Grid.ColumnDefinitions><ColumnDefinition Width="20"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
                 <FontIcon Glyph="&#xE768;" FontSize="16"/><TextBlock Grid.Column="1" Tag="label" Text="Continue listening" VerticalAlignment="Center"/>
-              </Grid>
-            </Button>
-            <Button x:Name="NavGenres" Tag="genre" Click="OnNavigate" Style="{StaticResource AuroraNavButtonStyle}"
-                    ToolTipService.ToolTip="Genres" AutomationProperties.Name="Genres">
-              <Grid ColumnSpacing="14">
-                <Grid.ColumnDefinitions><ColumnDefinition Width="20"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
-                <FontIcon Glyph="&#xE8D6;" FontSize="16"/><TextBlock Grid.Column="1" Tag="label" Text="Genres" VerticalAlignment="Center"/>
               </Grid>
             </Button>
           </StackPanel>
