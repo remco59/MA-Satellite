@@ -452,7 +452,7 @@
         <!-- Home: greeting and real library data only. -->
         <ScrollViewer x:Name="HomeShelves" Grid.Row="2" Visibility="Collapsed" Margin="-12,0,-12,0"
                       HorizontalScrollBarVisibility="Disabled" VerticalScrollBarVisibility="Auto">
-          <StackPanel Spacing="28" Padding="12,0,12,24">
+          <StackPanel Spacing="24" Padding="12,0,12,24">
             <StackPanel Spacing="4">
               <TextBlock x:Name="HomeGreeting" Text="Good day" Style="{StaticResource AuroraTitleStyle}" FontSize="32"/>
               <TextBlock x:Name="HomeSubtitle" Text="Here's your music." Style="{StaticResource AuroraSubtitleStyle}" FontSize="16"/>
@@ -462,7 +462,7 @@
               <TextBlock Text="Listening modes" Style="{StaticResource AuroraSectionTitleStyle}"/>
               <ItemsRepeater x:Name="ModesList" ItemTemplate="{StaticResource ModeTemplate}">
                 <ItemsRepeater.Layout>
-                  <UniformGridLayout MinItemWidth="230" MinItemHeight="68" MinColumnSpacing="12" MinRowSpacing="12" ItemsStretch="Fill"/>
+                  <UniformGridLayout MinItemWidth="180" MinItemHeight="68" MinColumnSpacing="10" MinRowSpacing="10" ItemsStretch="Fill"/>
                 </ItemsRepeater.Layout>
               </ItemsRepeater>
             </StackPanel>
