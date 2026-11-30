@@ -613,12 +613,10 @@ public sealed partial class LibraryWindow : Window
         var regular = (Style)Application.Current.Resources["AuroraNavButtonStyle"];
         // Library categories keep their sidebar item lit while an album or playlist is open inside them.
         var section = _tab == "liked" ? "album" : _tab;
-        foreach (var button in new[] { NavHome, NavDiscover, NavSearch, NavPlaylist, NavAlbum, NavArtist, NavTrack, NavRadio, NavAudiobooks, NavPodcasts, NavInProgress, NavGenres, NavNow, NavQueue })
+        foreach (var button in new[] { NavHome, NavDiscover, NavSearch, NavPlaylist, NavAlbum, NavArtist, NavTrack, NavGenres, NavRadio, NavAudiobooks, NavPodcasts, NavInProgress })
         {
             var tag = (string?)button.Tag;
-            // Queue opens the Now playing page on its Up Next tab, so only Now playing is lit there.
-            var active = tag == "queue" ? false : tag == section;
-            button.Style = active ? selected : regular;
+            button.Style = tag == section ? selected : regular;
         }
 
         FooterExpandIcon.Glyph = _tab == "now" ? "\uE70D" : "\uE70E";
