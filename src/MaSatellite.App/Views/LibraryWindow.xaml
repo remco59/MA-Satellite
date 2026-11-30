@@ -174,7 +174,7 @@
                 <FontIcon Glyph="&#xE721;" FontSize="16"/><TextBlock Grid.Column="1" Tag="label" Text="Search" VerticalAlignment="Center"/>
               </Grid>
             </Button>
-            <TextBlock Tag="label" Text="YOUR LIBRARY" Margin="14,20,0,6" Style="{StaticResource AuroraSectionLabelStyle}"/>
+            <TextBlock Tag="label" Text="YOUR COLLECTION" Margin="14,20,0,6" Style="{StaticResource AuroraSectionLabelStyle}"/>
             <Button x:Name="NavPlaylist" Tag="playlist" Click="OnNavigate" Style="{StaticResource AuroraNavButtonStyle}"
                     ToolTipService.ToolTip="Playlists" AutomationProperties.Name="Playlists">
               <Grid ColumnSpacing="14">
@@ -217,7 +217,7 @@
                 <FontIcon Glyph="&#xE93E;" FontSize="16"/><TextBlock Grid.Column="1" Tag="label" Text="Radio" VerticalAlignment="Center"/>
               </Grid>
             </Button>
-            <TextBlock Tag="label" Text="SPOKEN WORD" Margin="14,20,0,6" Style="{StaticResource AuroraSectionLabelStyle}"/>
+            
             <Button x:Name="NavAudiobooks" Tag="audiobook" Click="OnNavigate" Style="{StaticResource AuroraNavButtonStyle}"
                     ToolTipService.ToolTip="Audiobooks" AutomationProperties.Name="Audiobooks">
               <Grid ColumnSpacing="14">
