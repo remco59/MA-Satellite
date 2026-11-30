@@ -203,19 +203,11 @@
                 <FontIcon Glyph="&#xE8D6;" FontSize="16"/><TextBlock Grid.Column="1" Tag="label" Text="Tracks" VerticalAlignment="Center"/>
               </Grid>
             </Button>
-            <TextBlock Tag="label" Text="PLAYBACK" Margin="14,20,0,6" Style="{StaticResource AuroraSectionLabelStyle}"/>
-            <Button x:Name="NavNow" Tag="now" Click="OnNavigate" Style="{StaticResource AuroraNavButtonStyle}"
-                    ToolTipService.ToolTip="Now playing" AutomationProperties.Name="Now playing">
+            <Button x:Name="NavGenres" Tag="genre" Click="OnNavigate" Style="{StaticResource AuroraNavButtonStyle}"
+                    ToolTipService.ToolTip="Genres" AutomationProperties.Name="Genres">
               <Grid ColumnSpacing="14">
                 <Grid.ColumnDefinitions><ColumnDefinition Width="20"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
-                <FontIcon Glyph="&#xE767;" FontSize="16"/><TextBlock Grid.Column="1" Tag="label" Text="Now playing" VerticalAlignment="Center"/>
-              </Grid>
-            </Button>
-            <Button x:Name="NavQueue" Click="OnOpenQueue" Style="{StaticResource AuroraNavButtonStyle}"
-                    ToolTipService.ToolTip="Queue" AutomationProperties.Name="Queue">
-              <Grid ColumnSpacing="14">
-                <Grid.ColumnDefinitions><ColumnDefinition Width="20"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
-                <FontIcon Glyph="&#xE8FD;" FontSize="16"/><TextBlock Grid.Column="1" Tag="label" Text="Queue" VerticalAlignment="Center"/>
+                <FontIcon Glyph="&#xE8D6;" FontSize="16"/><TextBlock Grid.Column="1" Tag="label" Text="Genres" VerticalAlignment="Center"/>
               </Grid>
             </Button>
             <Button x:Name="NavRadio" Tag="radio" Click="OnNavigate" Style="{StaticResource AuroraNavButtonStyle}"
@@ -225,7 +217,7 @@
                 <FontIcon Glyph="&#xE93E;" FontSize="16"/><TextBlock Grid.Column="1" Tag="label" Text="Radio" VerticalAlignment="Center"/>
               </Grid>
             </Button>
-            <TextBlock Tag="label" Text="SPOKEN WORD" Margin="14,20,0,6" Style="{StaticResource AuroraSectionLabelStyle}"/>
+            
             <Button x:Name="NavAudiobooks" Tag="audiobook" Click="OnNavigate" Style="{StaticResource AuroraNavButtonStyle}"
                     ToolTipService.ToolTip="Audiobooks" AutomationProperties.Name="Audiobooks">
               <Grid ColumnSpacing="14">
@@ -245,13 +237,6 @@
               <Grid ColumnSpacing="14">
                 <Grid.ColumnDefinitions><ColumnDefinition Width="20"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
                 <FontIcon Glyph="&#xE768;" FontSize="16"/><TextBlock Grid.Column="1" Tag="label" Text="Continue listening" VerticalAlignment="Center"/>
-              </Grid>
-            </Button>
-            <Button x:Name="NavGenres" Tag="genre" Click="OnNavigate" Style="{StaticResource AuroraNavButtonStyle}"
-                    ToolTipService.ToolTip="Genres" AutomationProperties.Name="Genres">
-              <Grid ColumnSpacing="14">
-                <Grid.ColumnDefinitions><ColumnDefinition Width="20"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
-                <FontIcon Glyph="&#xE8D6;" FontSize="16"/><TextBlock Grid.Column="1" Tag="label" Text="Genres" VerticalAlignment="Center"/>
               </Grid>
             </Button>
           </StackPanel>
@@ -452,7 +437,7 @@
         <!-- Home: greeting and real library data only. -->
         <ScrollViewer x:Name="HomeShelves" Grid.Row="2" Visibility="Collapsed" Margin="-12,0,-12,0"
                       HorizontalScrollBarVisibility="Disabled" VerticalScrollBarVisibility="Auto">
-          <StackPanel Spacing="28" Padding="12,0,12,24">
+          <StackPanel Spacing="24" Padding="12,0,12,24">
             <StackPanel Spacing="4">
               <TextBlock x:Name="HomeGreeting" Text="Good day" Style="{StaticResource AuroraTitleStyle}" FontSize="32"/>
               <TextBlock x:Name="HomeSubtitle" Text="Here's your music." Style="{StaticResource AuroraSubtitleStyle}" FontSize="16"/>
@@ -462,7 +447,7 @@
               <TextBlock Text="Listening modes" Style="{StaticResource AuroraSectionTitleStyle}"/>
               <ItemsRepeater x:Name="ModesList" ItemTemplate="{StaticResource ModeTemplate}">
                 <ItemsRepeater.Layout>
-                  <UniformGridLayout MinItemWidth="230" MinItemHeight="68" MinColumnSpacing="12" MinRowSpacing="12" ItemsStretch="Fill"/>
+                  <UniformGridLayout MinItemWidth="180" MinItemHeight="68" MinColumnSpacing="10" MinRowSpacing="10" ItemsStretch="Fill"/>
                 </ItemsRepeater.Layout>
               </ItemsRepeater>
             </StackPanel>

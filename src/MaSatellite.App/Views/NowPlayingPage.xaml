@@ -100,11 +100,11 @@
       <!-- Main player -->
       <Border x:Name="HeroCard" CornerRadius="{StaticResource AuroraRadiusL}" Padding="28" Background="{StaticResource AuroraHeroGradient}"
               BorderBrush="{StaticResource AuroraBorder}" BorderThickness="1">
-        <Grid x:Name="Hero" ColumnSpacing="36" RowSpacing="22">
+        <Grid x:Name="Hero" ColumnSpacing="28" RowSpacing="18">
           <Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
           <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
 
-          <Border x:Name="ArtFrame" Width="280" Height="280" CornerRadius="{StaticResource AuroraRadiusL}" Background="{StaticResource AuroraSurfaceRaised}"
+          <Border x:Name="ArtFrame" Width="248" Height="248" CornerRadius="{StaticResource AuroraRadiusL}" Background="{StaticResource AuroraSurfaceRaised}"
                   VerticalAlignment="Top" HorizontalAlignment="Left" BorderBrush="#339B8CFF" BorderThickness="1">
             <Grid>
               <FontIcon Glyph="&#xE8D6;" FontSize="64" Foreground="{StaticResource AuroraMuted}" Opacity="0.5"/>
@@ -151,8 +151,8 @@
             </Button>
           </StackPanel>
 
-          <StackPanel x:Name="HeroControls" Grid.Column="1" Grid.Row="1" Spacing="12" VerticalAlignment="Bottom">
-            <StackPanel Orientation="Horizontal" Spacing="14">
+          <StackPanel x:Name="HeroControls" Grid.Column="1" Grid.Row="1" Spacing="12" VerticalAlignment="Bottom" HorizontalAlignment="Stretch">
+            <StackPanel Orientation="Horizontal" Spacing="14" HorizontalAlignment="Center">
               <Button x:Name="ShuffleButton" Click="OnShuffleClick" IsEnabled="False" Style="{StaticResource AuroraIconButtonStyle}"
                       ToolTipService.ToolTip="Shuffle" AutomationProperties.Name="Toggle shuffle">
                 <FontIcon x:Name="ShuffleIcon" Glyph="&#xE8B1;" FontSize="16"/>
@@ -177,7 +177,7 @@
                 <FontIcon x:Name="RepeatIcon" Glyph="&#xE8EE;" FontSize="16"/>
               </Button>
             </StackPanel>
-            <Grid ColumnSpacing="12" MaxWidth="640" HorizontalAlignment="Stretch">
+            <Grid x:Name="SeekLayout" ColumnSpacing="12" Width="680" MaxWidth="680" HorizontalAlignment="Center">
               <Grid.ColumnDefinitions><ColumnDefinition Width="44"/><ColumnDefinition Width="*"/><ColumnDefinition Width="44"/></Grid.ColumnDefinitions>
               <TextBlock x:Name="ElapsedText" Text="0:00" FontSize="12" Foreground="{StaticResource AuroraTextOnArt}" VerticalAlignment="Center" TextAlignment="Right"/>
               <Slider x:Name="SeekSlider" Grid.Column="1" Minimum="0" Maximum="1" IsEnabled="False" IsThumbToolTipEnabled="False"

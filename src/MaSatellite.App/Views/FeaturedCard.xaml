@@ -4,16 +4,16 @@
   xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
   xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
   <!-- Large featured playlist: full-bleed artwork, a scrim for legibility, one primary action and shuffle. -->
-  <Grid x:Name="Root" Height="252" CornerRadius="{StaticResource AuroraRadiusL}">
+  <Grid x:Name="Root" Height="196" CornerRadius="{StaticResource AuroraRadiusL}">
     <Rectangle x:Name="Backdrop" RadiusX="20" RadiusY="20" Fill="{StaticResource AuroraHeroGradient}"/>
     <Rectangle RadiusX="20" RadiusY="20" Fill="{StaticResource AuroraScrim}"/>
     <Rectangle RadiusX="20" RadiusY="20" Fill="{StaticResource AuroraAtmosphereGradient}" IsHitTestVisible="False"/>
     <Button x:Name="SurfaceButton" Click="OnOpen" Style="{StaticResource AuroraSurfaceButtonStyle}" CornerRadius="{StaticResource AuroraRadiusL}"/>
-    <Grid Padding="32" RowSpacing="14">
+    <Grid Padding="24" RowSpacing="12">
       <Grid.RowDefinitions><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
       <StackPanel Spacing="6" VerticalAlignment="Center" HorizontalAlignment="Left" MaxWidth="440" IsHitTestVisible="False">
         <TextBlock x:Name="EyebrowText" Style="{StaticResource AuroraSectionLabelStyle}" Foreground="{StaticResource AuroraAccentLight}"/>
-        <TextBlock x:Name="TitleText" FontSize="32" FontWeight="SemiBold" Foreground="White"
+        <TextBlock x:Name="TitleText" FontSize="30" FontWeight="SemiBold" Foreground="White"
                    TextWrapping="Wrap" TextTrimming="CharacterEllipsis" MaxLines="2"/>
         <TextBlock x:Name="DescriptionText" FontSize="14" Foreground="{StaticResource AuroraTextOnArt}" TextWrapping="Wrap"
                    TextTrimming="CharacterEllipsis" MaxLines="2"/>

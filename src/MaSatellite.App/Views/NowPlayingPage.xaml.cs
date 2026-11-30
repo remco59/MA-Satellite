@@ -257,6 +257,11 @@ public sealed partial class NowPlayingPage : UserControl
         QueueList.ItemTemplate = (DataTemplate)Resources[width < 880 ? "QueueRowNarrow" : "QueueRowWide"];
 
         var narrow = width < 760;
+        // The seek bar needs an explicit width because a centered Grid with a star column
+        // can otherwise measure at the Slider's tiny desired width inside a vertical StackPanel.
+        // Keep it centered below the transport controls and fit it to the available hero column.
+        SeekLayout.Width = Math.Clamp(width - (narrow ? 36 : 324), 160, 680);
+
         if (_layoutApplied && narrow == _narrow)
         {
             return;
@@ -264,9 +269,9 @@ public sealed partial class NowPlayingPage : UserControl
 
         _layoutApplied = true;
         _narrow = narrow;
-        ArtFrame.Width = ArtFrame.Height = narrow ? Math.Clamp(width - 96, 160, 260) : 280;
-        HeroCard.Padding = new Thickness(narrow ? 18 : 28);
-        TitleText.FontSize = narrow ? 20 : 32;
+        ArtFrame.Width = ArtFrame.Height = narrow ? Math.Clamp(width - 96, 160, 240) : 248;
+        HeroCard.Padding = new Thickness(narrow ? 18 : 24);
+        TitleText.FontSize = narrow ? 20 : 30;
         Hero.RowDefinitions.Clear();
         if (narrow)
         {
